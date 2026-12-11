@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>末班车之后</title>
+<link rel="stylesheet" href="style.css?v=19"><body>
+<main id="home"><section class="login"><p class="tag">项目交接终端</p><h1>末班车之后</h1><p>昨晚的交接记录上，有你的名字。</p><p class="intro">打开桌面上的邮件，查阅附件和消息。遇到可疑的细节，可以截取画面，交给你平时用的 AI 一起查。</p><button id="start">开始调查</button> <button id="demo">操作示范</button></section></main>
+<main id="desk" hidden aria-label="林知远的桌面">
+  <section id="monitor" aria-label="模拟电脑"><nav id="nav" aria-label="桌面快捷方式"></nav>
+  <section id="desktop-recent" aria-label="最近文件" hidden></section><article id="window" hidden aria-labelledby="title">
+    <div class="bar" id="window-bar"><b id="title"></b><div class="controls"><button id="minimise" aria-label="最小化" title="最小化">―</button><button id="maximise" aria-label="最大化" title="最大化／还原">□</button><button id="close" aria-label="关闭窗口" title="关闭窗口">×</button></div></div>
+    <div id="content" tabindex="-1"></div>
+  </article>
+  <aside id="status" aria-live="polite"></aside>
+  <div class="taskbar">
+    <div class="task-middle">
+      <button id="desktop-button" aria-label="开始" title="开始"><img class="start-mark" src="assets/desktop-icon-start.png" alt=""></button>
+      <button id="task-search" aria-label="搜索应用" title="搜索应用"><span aria-hidden="true">⌕</span><span>搜索</span></button>
+      <div class="task-pins" aria-label="固定的应用">
+        <button data-action="open" data-value="files" aria-label="打开文件" title="文件"><img src="assets/desktop-icon-files.png" alt=""></button>
+        <button data-action="open" data-value="browser" aria-label="打开浏览器" title="浏览器"><img src="assets/desktop-icon-browser.png" alt=""></button>
+        <button data-action="open" data-value="chat" aria-label="打开微信" title="微信"><img src="assets/desktop-icon-chat.png" alt=""></button>
+      </div>
+      <div id="tasks" aria-label="已打开的窗口"></div>
+    </div>
+    <div class="system-tray" aria-label="系统状态"><span aria-hidden="true">⌃</span><span class="connection" title="网络已连接" aria-hidden="true">◔</span><time>08:42</time></div>
+  </div>
+</section></main><dialog id="contact-profile" aria-label="联系人资料"></dialog><dialog id="image-viewer" aria-label="查看大图"><div><strong></strong><button data-action="close-image" aria-label="关闭大图">×</button></div><img alt=""></dialog><script src="game.js?v=17"></script></body></html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,16 @@
+{
+  "_说明": "复制成 npc-bridge.json 后修改。adapter 可选 claude / command / openai / none。",
+
+  "adapter": "claude",
+  "model": "haiku",
+  "port": 8746,
+  "timeout": 25,
+
+  "_command 例子（别的命令行 AI 工具）": "把 adapter 改成 command，再填 command。{prompt} 是系统提示加对话。stdin 可选 prompt（默认，整段写入标准输入）/ user / none（只用参数）。下面这条 Codex 的写法我还没有在真机上验证过。",
+  "_command": ["codex", "exec", "--skip-git-repo-check", "-"],
+
+  "_openai 例子（DeepSeek、本地 Ollama 等）": "把 adapter 改成 openai，再填下面三项。密钥也可以放在环境变量里，用 api_key_env 指定变量名。",
+  "_base_url": "https://api.deepseek.com/v1",
+  "_model": "deepseek-chat",
+  "_api_key_env": "DEEPSEEK_API_KEY"
+}
